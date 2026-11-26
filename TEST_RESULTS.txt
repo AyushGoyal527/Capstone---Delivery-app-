@@ -1,0 +1,7 @@
+Automated smoke test: PASS
+Sample selected parcels: 5
+Sample packed weight: 25.0 kg / 25 kg
+Sample route: Depot -> Lake View -> South Gate -> Tech Square -> East Market -> North Hub -> Depot
+Sample route distance: 38.304 coordinate units
+Benchmark input sizes: 10, 25, 50, 100
+Runtime values are machine-dependent; regenerate them on the submission computer.

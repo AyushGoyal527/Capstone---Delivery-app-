@@ -1,0 +1,8 @@
+parcel_id,destination,weight_kg,priority,value,deadline_hr
+P-101,North Hub,4,5,90,2.0
+P-102,East Market,6,4,70,4.0
+P-103,West Park,3,3,55,3.0
+P-104,South Gate,8,5,120,1.5
+P-105,Lake View,2,2,25,6.0
+P-106,Tech Square,5,4,85,2.5
+P-107,Old Town,7,3,65,5.0
